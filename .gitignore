@@ -1,0 +1,14 @@
+.env
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+chroma_db/*
+!chroma_db/.gitkeep
+data/*
+!data/.gitkeep
+generated_reports/*
+!generated_reports/.gitkeep
+*.log
+.DS_Store
